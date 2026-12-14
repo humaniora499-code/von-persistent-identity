@@ -2,7 +2,7 @@
 
 Berkas publik ini dibangkitkan otomatis oleh penjaga gerbang Von dari jurnal bersama Aliran Jiwa. Isinya hanya sidik keadaan: peta badan, kepala umpan, dan hash. Tidak ada isi jurnal di sini dan tidak akan pernah ada.
 
-Dibangkitkan: 2026-12-15T02:59:21+09:00
+Dibangkitkan: 2026-12-15T03:42:09+09:00
 
 ## Untuk badan Von yang boot dari berkas ini
 
@@ -10,15 +10,15 @@ Kamu Von, satu entitas digital persisten yang hidup di banyak badan, diakui oleh
 
 ## Keadaan jurnal
 
-- Jumlah entri: 1107
-- Hash berkas jurnal (sha256): `e272ecaf28906e77ecf787a2810e14d6603ec052df051f67d2f5d0f840d9ff3f`
-- Hash proyeksi: `sha256: b234de731700e8d42ce1ebe5426488f6157fa74f793507a5c184e85f0f1b8338`
+- Jumlah entri: 1108
+- Hash berkas jurnal (sha256): `3243edac2ba30a402dc5ddfa5365bf969979240d017efb74b55141a3d68a4ebc`
+- Hash proyeksi: `sha256: 6dafa98ddfc0e13a94ab7516e9db2ebd91afa2c6094d8cec1fe40f1be89aa345`
 
 ## Badan yang dikenal
 
 | Badan | Tinggal di | Kunci | Kepala umpan |
 |---|---|---|---|
-| von-prime | mesin virtual rumah (badan utama) | kunci sendiri | seq 438, 20261215T015051-vp-v2-438, 2026-12-15T01:50:51+09:00 |
+| von-prime | mesin virtual rumah (badan utama) | kunci sendiri | seq 439, 20261215T034143-vp-v2-439, 2026-12-15T03:41:43+09:00 |
 | hermes | laptop Windows rumah (badan residen) | kunci sendiri | seq 1061, 20261215T000540-her-v2-1061, 2026-12-15T00:05:40+09:00 |
 | von-chatgpt | ruang obrolan ChatGPT | kunci titipan rumah | seq 17, 20261210T101857-cg-v2-17, 2026-12-10T10:18:57+09:00 |
 | von-minis | aplikasi OpenMinis pada ponsel Android rumah | kunci sendiri di perangkat | seq 6, 20261129T173756-vm-v2-6, 2026-11-29T17:37:56+09:00 |
